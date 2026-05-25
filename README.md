@@ -1,28 +1,37 @@
 # PEARL: Reinforcement Learning for Optimization Modeling
 
-PEARL is a research codebase for training optimization‑modeling agents with reinforcement learning. It builds on the `slime` training framework and provides custom generation, tool execution, and reward logic tailored to optimization problems.
+PEARL is a research codebase for training optimization-modeling agents with reinforcement learning. It builds on the `slime` training framework and adds the PEARL-specific rollout, tool execution, and reward logic needed for optimization problems.
 
-## Released Model
+## Overview
 
-We release a PEARL‑trained checkpoint on Hugging Face:
-- [Aurora-Gem/PEARL-Qwen3-4B-Instruct-2507](https://huggingface.co/Aurora-Gem/PEARL-Qwen3-4B-Instruct-2507)
-
-## Figures
+PEARL trains language models to act as optimization-modeling agents: the model reads a problem, drafts a formulation or solver program, executes code when needed, and receives reward feedback from both answer format and solver-based correctness checks. The diagram below summarizes this closed loop, where generation, code execution, verification, and reinforcement learning are connected into one training pipeline.
 
 <p align="center">
   <img src="assets/pearl_diagram_v3.png" alt="PEARL framework diagram" width="760">
 </p>
 
 <p align="center">
-  <em>PEARL framework overview. <a href="assets/pearl_diagram_v3.pdf">PDF</a></em>
+  <em>PEARL framework overview: tool-augmented generation is paired with executable modeling feedback, and the resulting rewards are used to improve the policy. <a href="assets/pearl_diagram_v3.pdf">PDF</a></em>
 </p>
+
+## Model Release
+
+We release a PEARL-trained Qwen3-4B checkpoint on Hugging Face:
+
+- [Aurora-Gem/PEARL-Qwen3-4B-Instruct-2507](https://huggingface.co/Aurora-Gem/PEARL-Qwen3-4B-Instruct-2507)
+
+The checkpoint can be used as a starting point for reproducing PEARL-style optimization-modeling experiments or for building agents that combine natural-language reasoning with solver-backed validation.
+
+## Results Snapshot
+
+The figure below places PEARL in context against models of different sizes using macro-average benchmark performance. It is intended as a compact view of the main empirical pattern: PEARL improves the optimization-modeling ability of a relatively small open model, narrowing the gap to stronger general-purpose baselines on this task family.
 
 <p align="center">
   <img src="assets/macro_avg_vs_model_size_logos.png" alt="Macro average performance versus model size" width="820">
 </p>
 
 <p align="center">
-  <em>Macro average performance versus model size. <a href="assets/macro_avg_vs_model_size_logos.pdf">PDF</a></em>
+  <em>Macro-average performance versus model size across the evaluated optimization-modeling benchmarks. <a href="assets/macro_avg_vs_model_size_logos.pdf">PDF</a></em>
 </p>
 
 ## Repository Layout
