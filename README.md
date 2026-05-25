@@ -2,10 +2,34 @@
 
 PEARL is a research codebase for training optimization‑modeling agents with reinforcement learning. It builds on the `slime` training framework and provides custom generation, tool execution, and reward logic tailored to optimization problems.
 
+## Released Model
+
+We release a PEARL‑trained checkpoint on Hugging Face:
+- [Aurora-Gem/PEARL-Qwen3-4B-Instruct-2507](https://huggingface.co/Aurora-Gem/PEARL-Qwen3-4B-Instruct-2507)
+
+## Figures
+
+<p align="center">
+  <img src="assets/pearl_diagram_v3.png" alt="PEARL framework diagram" width="760">
+</p>
+
+<p align="center">
+  <em>PEARL framework overview. <a href="assets/pearl_diagram_v3.pdf">PDF</a></em>
+</p>
+
+<p align="center">
+  <img src="assets/macro_avg_vs_model_size_logos.png" alt="Macro average performance versus model size" width="820">
+</p>
+
+<p align="center">
+  <em>Macro average performance versus model size. <a href="assets/macro_avg_vs_model_size_logos.pdf">PDF</a></em>
+</p>
+
 ## Repository Layout
 
 ```
 PEARL/
+├── assets/             # Figures used by this README
 ├── benchmark/          # JSONL benchmarks in slime format
 ├── core/               # PEARL-specific generate/reward logic
 ├── slime/              # Training framework (docs, examples, trainers)
