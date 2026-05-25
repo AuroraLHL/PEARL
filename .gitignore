@@ -1,0 +1,130 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environments
+.env
+.env.local
+
+# ML/DL
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.pb
+*.onnx
+*.pkl
+*.pickle
+checkpoints/
+wandb/
+mlruns/
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+ray_logs/
+tensorboard/
+tb_logs/
+
+# Experiments & Results
+experiments/
+outputs/
+results/
+runs/
+
+# Data (uncomment if needed)
+# data/
+# datasets/
+# *.csv
+# *.json
+# *.jsonl
+
+# Models (uncomment if needed)
+# models/
+# pretrained/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
+*~
+.tmp/
+tmp/
+
+# Ray
+.ray/
+ray_results/
+
+# Slurm
+slurm-*.out
+*.slurm.out
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling
+*.prof
+*.lprof
+
+/slime/scripts/
+/slime/examples/eval/scripts/
+
+data/
